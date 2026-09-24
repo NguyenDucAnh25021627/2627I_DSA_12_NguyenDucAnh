@@ -1,2 +1,9 @@
+# 1. Ignore everything by default
 /*
-!edu/princeton/cs/algs4
+
+# 2. Allow Git to read your .gitignore file
+!.gitignore
+
+# 3. Allow the edu folder and all its contents
+!edu.princeton.cs.algs4/
+!edu.princeton.cs.algs4/**
