@@ -7,3 +7,5 @@
 # 3. Allow the edu folder and all its contents
 !edu.princeton.cs.algs4/
 !edu.princeton.cs.algs4/**
+!edu/
+!edu/**
