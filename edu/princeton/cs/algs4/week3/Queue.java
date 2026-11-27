@@ -1,4 +1,4 @@
-package edu.princeton.cs.algs4;
+package edu.princeton.cs.algs4.week3;
 
 import java.util.Scanner;
 import java.util.Stack;
