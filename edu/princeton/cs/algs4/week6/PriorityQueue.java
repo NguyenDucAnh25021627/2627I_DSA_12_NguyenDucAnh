@@ -1,7 +1,6 @@
-package edu.princeton.cs.algs4.week5;
+package edu.princeton.cs.algs4.week6;
 
 import java.util.ArrayList;
-import java.util.List;
 
 record Data<T> (T data, int priority){}
 

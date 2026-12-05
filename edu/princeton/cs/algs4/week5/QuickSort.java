@@ -4,6 +4,7 @@ import java.io.BufferedReader;
 import java.io.BufferedWriter;
 import java.io.IOException;
 import java.io.InputStreamReader;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Stream;
 
@@ -21,6 +22,28 @@ public class QuickSort {
         Integer value_a = arr.get(a);
         arr.set(a, arr.get(b));
         arr.set(b, value_a);
+    }
+
+    public static List<Integer> partionQuickSort(List<Integer> arr) {
+        ArrayList<Integer> left = new ArrayList<>();
+        ArrayList<Integer> equal = new ArrayList<>();
+        ArrayList<Integer> right = new ArrayList<>();
+        int pivot = arr.get(0);
+        equal.add(pivot);
+        for (int i = 1; i < arr.size(); i++){
+            int current = arr.get(i);
+            if (current < pivot){
+                left.add(current);
+            }else if (current > pivot){
+                right.add(current);
+            }else{
+                equal.add(current);
+            }
+        }
+        ArrayList<Integer> combined = new ArrayList<>(left);
+        combined.addAll(equal);
+        combined.addAll(right);
+        return combined;
     }
 
     public static List<Integer> quickSort(List<Integer> arr) {
